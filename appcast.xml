@@ -3,6 +3,15 @@
   <channel>
     <title>Kalem</title>
     <item>
+      <title>Kalem 1.3.2</title>
+      <pubDate>Fri, 06 Nov 2026 18:53:41 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[TIF ve TIFF belgeleri artık Belge masasına eklenebilir. Çok sayfalı TIFF dosyalarının tüm sayfaları sırası ve yönü korunarak PDF’e çevrilir; ZIP içindeki TIFF belgeleri de desteklenir.]]></description>
+      <enclosure url="https://github.com/h4yfans/kalem-releases/releases/download/v1.3.2/Kalem-1.3.2.dmg" type="application/octet-stream" sparkle:edSignature="FnypdB+lY8ij4eKBJ1iWQ4tRi5MnKvqd0qvOvL8nLzGsQkDTHt2sQlyKCXWv0yoSjcsquqn+nPf9ugnpuvJ2Dw==" length="5596652"/>
+    </item>
+    <item>
       <title>Kalem 1.3.1</title>
       <pubDate>Wed, 21 Oct 2026 10:21:59 +0000</pubDate>
       <sparkle:version>34</sparkle:version>
